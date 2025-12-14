@@ -1,0 +1,516 @@
+
+/* =============== GLOBAL =============== */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background: #ffffff;
+    color: #333;
+}
+
+/* =============== HEADER =============== */
+header{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 65px;
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+    z-index: 1000;
+}
+
+.logo img{
+    width: 110px;
+    cursor: pointer;
+}
+
+/* NAV MENU */
+.nav ul{
+    list-style: none;
+    display: flex;
+    gap: 28px;
+}
+
+.nav ul li a{
+    text-decoration: none;
+    color: #333;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.nav ul li a:hover{
+    background: #4c52ff;
+    color: #fff;
+}
+
+/* Hamburger Icon */
+.menu-icon{
+    display: none;
+    font-size: 32px;
+    cursor: pointer;
+}
+
+/* =============== MAIN CONTENT (Fixed for header) =============== */
+maiån {
+    margin-top: 65px; /* Same as header height */
+}
+
+/* =============== MEMBER SECTION =============== */
+.member-section {
+    padding: 4rem 2rem;
+    text-align: center;
+    background: linear-gradient(to bottom, #ffffff, #f0f7ff);
+    margin-top: 65px; /* Important: Add space for fixed header */
+}
+
+.member-section h2 {
+    font-size: 2.8rem;
+    color: #1e5799;
+    margin-bottom: 0.5rem;
+    position: relative;
+    display: inline-block;
+}
+
+.member-section h2 span {
+    color: #ff6b35;
+}
+
+.member-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 4px;
+    background: #ff6b35;
+    border-radius: 2px;
+}
+
+.member-section p {
+    color: #666;
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 2rem auto;
+}
+
+.member-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 1rem;
+}
+
+/* Member Card */
+.member-card {
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #eef2ff;
+}
+
+.member-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, #1e5799, #207cca);
+}
+
+.member-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.member-card img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #eef2ff;
+    margin-bottom: 1.5rem;
+    transition: transform 0.3s ease;
+}
+
+.member-card:hover img {
+    transform: scale(1.05);
+    border-color: #1e5799;
+}
+
+.member-card h3 {
+    color: #1e5799;
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.member-card p {
+    color: #ff6b35;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    background: #fff5f0;
+    padding: 0.3rem 1rem;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+.member-card span {
+    color: #666;
+    font-size: 0.9rem;
+    display: block;
+    margin-top: 0.5rem;
+    padding: 0.5rem;
+    background: #f8f9fa;
+    border-radius: 5px;
+}
+
+/* =============== JOIN SECTION =============== */
+.join-section {
+    padding: 4rem 2rem;
+    background: linear-gradient(135deg, #1e5799 0%, #207cca 100%);
+    color: white;
+    text-align: center;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.join-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.join-section > p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 3rem;
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+.join-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.join-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2.5rem 2rem;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.join-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: #ff6b35;
+}
+
+.join-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.join-card i {
+    font-size: 3rem;
+    color: #ff6b35;
+    margin-bottom: 1.5rem;
+    display: block;
+}
+
+.join-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.join-card p {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    opacity: 0.9;
+    line-height: 1.5;
+}
+
+.join-btn {
+    display: inline-block;
+    background: #ff6b35;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: 2px solid #ff6b35;
+    font-size: 1rem;
+}
+
+.join-btn:hover {
+    background: transparent;
+    color: #ff6b35;
+    transform: scale(1.05);
+}
+
+/* =============== FONT AWESOME =============== */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css');
+
+/* =============== RESPONSIVE DESIGN =============== */
+@media (max-width: 992px) {
+    .member-container {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .join-options {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    /* Header Responsive */
+    header {
+        height: auto;
+        flex-direction: column;
+        padding: 15px 20px;
+        text-align: center;
+    }
+    
+    .logo {
+        margin-bottom: 15px;
+    }
+    
+    .logo img {
+        height: 40px;
+    }
+    
+    .nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    
+    .nav ul li a {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+    
+    /* Member Section */
+    .member-section {
+        padding: 3rem 1rem;
+        margin-top: 120px; /* Adjusted for mobile header */
+    }
+    
+    .member-section h2 {
+        font-size: 2.2rem;
+    }
+    
+    .member-card {
+        padding: 1.5rem;
+    }
+    
+    .member-card img {
+        width: 120px;
+        height: 120px;
+    }
+    
+    /* Join Section */
+    .join-section h2 {
+        font-size: 2rem;
+    }
+    
+    .join-section > p {
+        font-size: 1.1rem;
+    }
+    
+    .join-card {
+        padding: 2rem 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 10px 15px;
+    }
+    
+    .nav ul {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .member-section {
+        padding: 2rem 1rem;
+        margin-top: 180px; /* More space for stacked navigation */
+    }
+    
+    .member-section h2 {
+        font-size: 1.8rem;
+    }
+    
+    .member-container {
+        grid-template-columns: 1fr;
+        max-width: 300px;
+    }
+    
+    .join-options {
+        grid-template-columns: 1fr;
+    }
+    
+    .join-section h2 {
+        font-size: 1.8rem;
+    }
+}
+
+/* =============== ANIMATIONS =============== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.member-card {
+    animation: fadeIn 0.5s ease forwards;
+}
+
+.member-card:nth-child(1) { animation-delay: 0.1s; }
+.member-card:nth-child(2) { animation-delay: 0.2s; }
+.member-card:nth-child(3) { animation-delay: 0.3s; }
+.member-card:nth-child(4) { animation-delay: 0.4s; }
+.member-card:nth-child(5) { animation-delay: 0.5s; }
+
+/* =============== ADDITIONAL ENHANCEMENTS =============== */
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Active link indicator */
+.nav ul li a.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 6px;
+    height: 6px;
+    background: #ff6b35;
+    border-radius: 50%;
+}
+
+/* Mobile menu toggle (optional enhancement) */
+.menu-toggle {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #333;
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+    }
+    
+    .nav {
+        display: none;
+        width: 100%;
+    }
+    
+    .nav.active {
+        display: block;
+    }
+    
+    .nav ul {
+        flex-direction: column;
+        padding: 10px 0;
+    }
+}
+
+/* Member card hover details */
+.member-card .member-details {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(30, 87, 153, 0.95);
+    color: white;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transform: scale(0.9);
+    transition: all 0.3s ease;
+    border-radius: 12px;
+}
+
+.member-card:hover .member-details {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.member-details h4 {
+    color: #ff6b35;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.member-details .contact-info {
+    margin-top: 15px;
+}
+
+.member-details .contact-info a {
+    color: white;
+    margin: 0 10px;
+    font-size: 1.2rem;
+    transition: color 0.3s;
+}
+
+.member-details .contact-info a:hover {
+    color: #ff6b35;
+}
